@@ -6,3 +6,7 @@
 
 # Preserve the on-disk bytes used by the reference checksums.
 hoi4-modding-guide/references/** -text !eol
+
+# Keep generated game files identical to the ZIP on Windows checkouts.
+mod/ToolpackArmy.mod text eol=lf
+mod/ToolpackArmy/** text eol=lf

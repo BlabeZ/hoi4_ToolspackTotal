@@ -1,0 +1,419 @@
+guiTypes = {
+    containerWindowType = {
+        name = "tpa_entry"
+        position = { x = -162 y = 99 }
+        size = { width = 123 height = 34 }
+        orientation = UPPER_RIGHT
+        buttonType = {
+            name = "tpa_open_button" position = { x = 0 y = 0 }
+            quadTextureSprite = "GFX_button_123x34" clicksound = click_default
+            buttonText = "tpa_open_button" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_open_button_tt"
+            shortcut = "ctrl+shift+G"
+        }
+    }
+    containerWindowType = {
+        name = "tpa_pick"
+        position = { x = -127 y = -206 }
+        size = { width = 254 height = 64 }
+        orientation = CENTER_DOWN
+        background = { name = "Background" spriteType = "GFX_tiled_window_small" }
+        buttonType = {
+            name = "tpa_pin" position = { x = 16 y = 15 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_pin" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_pin_tt"
+        }
+    }
+    containerWindowType = {
+        name = "tpa_army"
+        position = { x = -364 y = -361 }
+        size = { width = 270 height = 722 }
+        orientation = CENTER_RIGHT
+        moveable = yes
+        background = { name = "Background" spriteType = "GFX_tiled_window" }
+        instantTextBoxType = {
+            name = "tpa_title" position = { x = 16 y = 12 }
+            text = "tpa_title" font = "hoi_24header" format = center
+            maxWidth = 228 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_close" position = { x = 225 y = 8 }
+            quadTextureSprite = "GFX_closebutton" clicksound = click_default
+            pdx_tooltip = "tpa_close_tt"
+            shortcut = "ctrl+shift+G"
+        }
+        containerWindowType = {
+            name = "tpa_paper" position = { x = 12 y = 43 }
+            size = { width = 246 height = 136 }
+            background = { name = "Background" spriteType = "GFX_tiled_paper_flat_bg" }
+        }
+        instantTextBoxType = {
+            name = "tpa_place" position = { x = 18 y = 52 }
+            text = "tpa_place" font = "hoi4_typewriter22" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_owner" position = { x = 18 y = 76 }
+            text = "tpa_owner" font = "hoi4_typewriter16" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_where" position = { x = 18 y = 52 }
+            text = "tpa_where" font = "hoi4_typewriter22" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_where_hint" position = { x = 18 y = 76 }
+            text = "tpa_where_hint" font = "hoi4_typewriter16" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_control" position = { x = 18 y = 99 }
+            text = "tpa_control" font = "hoi4_typewriter16" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_disputed" position = { x = 18 y = 99 }
+            text = "tpa_disputed" font = "hoi4_typewriter16" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_select_hint" position = { x = 18 y = 99 }
+            text = "tpa_select_hint" font = "hoi4_typewriter16" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_change" position = { x = 24 y = 128 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_change" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_change_tt"
+        }
+        buttonType = {
+            name = "tpa_cancel" position = { x = 24 y = 128 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_cancel" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_cancel_tt"
+        }
+        containerWindowType = {
+            name = "tpa_template_bg" position = { x = 12 y = 178 }
+            size = { width = 246 height = 152 }
+            background = { name = "Background" spriteType = "GFX_tiled_window_small" }
+        }
+        instantTextBoxType = {
+            name = "tpa_template" position = { x = 18 y = 186 }
+            text = "tpa_template" font = "hoi_18mbs" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_slot_value" position = { x = 54 y = 214 }
+            text = "tpa_slot_value" font = "hoi_16mbs" format = center
+            maxWidth = 162 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_slot_decrease" position = { x = 26 y = 207 }
+            quadTextureSprite = "GFX_naval_decrease_amount" clicksound = click_default
+            pdx_tooltip = "tpa_slot_decrease_tt"
+        }
+        buttonType = {
+            name = "tpa_slot_increase" position = { x = 211 y = 207 }
+            quadTextureSprite = "GFX_naval_increase_amount" clicksound = click_default
+            pdx_tooltip = "tpa_slot_increase_tt"
+        }
+        instantTextBoxType = {
+            name = "tpa_preset_value" position = { x = 54 y = 249 }
+            text = "tpa_preset_value" font = "hoi_16mbs" format = center
+            maxWidth = 162 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_preset_decrease" position = { x = 26 y = 242 }
+            quadTextureSprite = "GFX_naval_decrease_amount" clicksound = click_default
+            pdx_tooltip = "tpa_preset_decrease_tt"
+        }
+        buttonType = {
+            name = "tpa_preset_increase" position = { x = 211 y = 242 }
+            quadTextureSprite = "GFX_naval_increase_amount" clicksound = click_default
+            pdx_tooltip = "tpa_preset_increase_tt"
+        }
+        instantTextBoxType = {
+            name = "tpa_battalions_value" position = { x = 54 y = 284 }
+            text = "tpa_battalions_value" font = "hoi_16mbs" format = center
+            maxWidth = 162 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_battalions_decrease" position = { x = 26 y = 277 }
+            quadTextureSprite = "GFX_naval_decrease_amount" clicksound = click_default
+            pdx_tooltip = "tpa_battalions_decrease_tt"
+        }
+        buttonType = {
+            name = "tpa_battalions_increase" position = { x = 211 y = 277 }
+            quadTextureSprite = "GFX_naval_increase_amount" clicksound = click_default
+            pdx_tooltip = "tpa_battalions_increase_tt"
+        }
+        instantTextBoxType = {
+            name = "tpa_saved" position = { x = 18 y = 247 }
+            text = "tpa_saved" font = "hoi_18mbs" format = center
+            maxWidth = 234 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_edit_hint" position = { x = 15 y = 280 }
+            text = "tpa_edit_hint" font = "hoi_16mbs" format = center
+            maxWidth = 240 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_foreign_hint" position = { x = 15 y = 280 }
+            text = "tpa_foreign_hint" font = "hoi_16mbs" format = center
+            maxWidth = 240 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_free_on" position = { x = 24 y = 320 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_free_on" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_free_on_tt"
+        }
+        buttonType = {
+            name = "tpa_free_off" position = { x = 24 y = 320 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_free_off" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_free_off_tt"
+        }
+        containerWindowType = {
+            name = "tpa_xp_bg" position = { x = 12 y = 356 }
+            size = { width = 246 height = 179 }
+            background = { name = "Background" spriteType = "GFX_tiled_window_small" }
+        }
+        instantTextBoxType = {
+            name = "tpa_xp_title" position = { x = 20 y = 363 }
+            text = "tpa_xp_title" font = "hoi_18mbs" format = center
+            maxWidth = 230 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_level_0" position = { x = 34 y = 383 }
+            quadTextureSprite = "GFX_sort_button_202x29" clicksound = click_default
+            buttonText = "tpa_level_0" buttonFont = "hoi_16mbs"
+            pdx_tooltip = "tpa_level_0_tt"
+        }
+        iconType = {
+            name = "tpa_level_0_badge" position = { x = 45 y = 384 }
+            spriteType = "GFX_unit_level"  frame = 1 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_0_on" position = { x = 199 y = 386 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 2 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_0_off" position = { x = 199 y = 386 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 1 alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_level_1" position = { x = 34 y = 410 }
+            quadTextureSprite = "GFX_sort_button_202x29" clicksound = click_default
+            buttonText = "tpa_level_1" buttonFont = "hoi_16mbs"
+            pdx_tooltip = "tpa_level_1_tt"
+        }
+        iconType = {
+            name = "tpa_level_1_badge" position = { x = 45 y = 411 }
+            spriteType = "GFX_unit_level"  frame = 2 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_1_on" position = { x = 199 y = 413 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 2 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_1_off" position = { x = 199 y = 413 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 1 alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_level_2" position = { x = 34 y = 437 }
+            quadTextureSprite = "GFX_sort_button_202x29" clicksound = click_default
+            buttonText = "tpa_level_2" buttonFont = "hoi_16mbs"
+            pdx_tooltip = "tpa_level_2_tt"
+        }
+        iconType = {
+            name = "tpa_level_2_badge" position = { x = 45 y = 438 }
+            spriteType = "GFX_unit_level"  frame = 3 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_2_on" position = { x = 199 y = 440 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 2 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_2_off" position = { x = 199 y = 440 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 1 alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_level_3" position = { x = 34 y = 464 }
+            quadTextureSprite = "GFX_sort_button_202x29" clicksound = click_default
+            buttonText = "tpa_level_3" buttonFont = "hoi_16mbs"
+            pdx_tooltip = "tpa_level_3_tt"
+        }
+        iconType = {
+            name = "tpa_level_3_badge" position = { x = 45 y = 465 }
+            spriteType = "GFX_unit_level"  frame = 4 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_3_on" position = { x = 199 y = 467 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 2 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_3_off" position = { x = 199 y = 467 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 1 alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_level_4" position = { x = 34 y = 491 }
+            quadTextureSprite = "GFX_sort_button_202x29" clicksound = click_default
+            buttonText = "tpa_level_4" buttonFont = "hoi_16mbs"
+            pdx_tooltip = "tpa_level_4_tt"
+        }
+        iconType = {
+            name = "tpa_level_4_badge" position = { x = 45 y = 492 }
+            spriteType = "GFX_unit_level"  frame = 5 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_4_on" position = { x = 199 y = 494 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 2 alwaystransparent = yes
+        }
+        iconType = {
+            name = "tpa_level_4_off" position = { x = 199 y = 494 }
+            spriteType = "GFX_generic_checkbox3_orange"  frame = 1 alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_kit" position = { x = 22 y = 538 }
+            text = "tpa_kit" font = "hoi_18mbs" format = center
+            maxWidth = 226 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "tpa_kit_min" position = { x = 22 y = 538 }
+            text = "tpa_kit_min" font = "hoi_18mbs" format = center
+            maxWidth = 226 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        containerWindowType = {
+            name = "tpa_track" position = { x = 59 y = 569 }
+            size = { width = 152 height = 12 }
+            background = { name = "Background" spriteType = "GFX_scroll_track_horisontal" }
+        }
+        buttonType = {
+            name = "tpa_tick_0" position = { x = 57 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_0_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_1" position = { x = 71 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_1_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_2" position = { x = 85 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_2_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_3" position = { x = 99 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_3_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_4" position = { x = 113 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_4_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_5" position = { x = 127 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_5_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_6" position = { x = 141 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_6_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_7" position = { x = 155 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_7_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_8" position = { x = 169 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_8_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_9" position = { x = 183 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_9_tt"
+            size = { x = 14 y = 20 }
+        }
+        buttonType = {
+            name = "tpa_tick_10" position = { x = 197 y = 565 }
+            quadTextureSprite = "GFX_tiled_window_transparent" clicksound = click_default
+            pdx_tooltip = "tpa_tick_10_tt"
+            size = { x = 14 y = 20 }
+        }
+        iconType = {
+            name = "tpa_knob" position = { x = 57 y = 567 }
+            spriteType = "GFX_scroll_drager"  alwaystransparent = yes
+        }
+        containerWindowType = {
+            name = "tpa_qty_bg" position = { x = 17 y = 591 }
+            size = { width = 236 height = 43 }
+            background = { name = "Background" spriteType = "GFX_tiled_window_small_small" }
+        }
+        instantTextBoxType = {
+            name = "tpa_quantity" position = { x = 60 y = 602 }
+            text = "tpa_quantity" font = "hoi_18mbs" format = center
+            maxWidth = 150 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_kit_decrease" position = { x = 24 y = 558 }
+            quadTextureSprite = "GFX_naval_decrease_amount" clicksound = click_default
+            pdx_tooltip = "tpa_kit_decrease_tt"
+        }
+        buttonType = {
+            name = "tpa_qty_decrease" position = { x = 24 y = 596 }
+            quadTextureSprite = "GFX_naval_decrease_amount" clicksound = click_default
+            pdx_tooltip = "tpa_qty_decrease_tt"
+        }
+        buttonType = {
+            name = "tpa_kit_increase" position = { x = 213 y = 558 }
+            quadTextureSprite = "GFX_naval_increase_amount" clicksound = click_default
+            pdx_tooltip = "tpa_kit_increase_tt"
+        }
+        buttonType = {
+            name = "tpa_qty_increase" position = { x = 213 y = 596 }
+            quadTextureSprite = "GFX_naval_increase_amount" clicksound = click_default
+            pdx_tooltip = "tpa_qty_increase_tt"
+        }
+        instantTextBoxType = {
+            name = "tpa_status" position = { x = 14 y = 640 }
+            text = "tpa_status" font = "hoi_16mbs" format = center
+            maxWidth = 242 maxHeight = 26 fixedsize = yes alwaystransparent = yes
+        }
+        buttonType = {
+            name = "tpa_build" position = { x = 24 y = 669 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_build" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_build_tt"
+        }
+        buttonType = {
+            name = "tpa_review" position = { x = 24 y = 669 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_review" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_review_tt"
+        }
+        buttonType = {
+            name = "tpa_confirm" position = { x = 24 y = 669 }
+            quadTextureSprite = "GFX_button_221x34" clicksound = click_default
+            buttonText = "tpa_confirm" buttonFont = "hoi_18mbs"
+            pdx_tooltip = "tpa_confirm_tt"
+        }
+    }
+}

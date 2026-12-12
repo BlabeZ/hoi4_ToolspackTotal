@@ -1,0 +1,363 @@
+scripted_gui = {
+    tpa_entry = {
+        context_type = player_context
+        window_name = "tpa_entry"
+        visible = { ROOT = { is_ai = no NOT = { has_country_flag = tpa_open } } }
+        effects = {
+            tpa_open_button_click = {
+                tpa_init = yes
+                set_country_flag = tpa_open
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = {
+                    limit = { NOT = { has_variable = tpa_target } }
+                    set_country_flag = tpa_choosing
+                }
+            }
+        }
+    }
+    tpa_pick = {
+        context_type = selected_state_context
+        window_name = "tpa_pick"
+        visible = { ROOT = { is_ai = no has_country_flag = tpa_open has_country_flag = tpa_choosing } }
+        effects = {
+            tpa_pin_click = {
+                ROOT = {
+                    set_variable = { tpa_target = PREV }
+                    clr_country_flag = tpa_choosing
+                    clr_country_flag = tpa_pending
+                    clr_country_flag = tpa_result
+                }
+                owner = { ROOT = { set_variable = { tpa_recipient = PREV } } }
+            }
+        }
+    }
+    tpa_army = {
+        context_type = player_context
+        window_name = "tpa_army"
+        visible = { ROOT = { is_ai = no has_country_flag = tpa_open } }
+        effects = {
+            tpa_close_click = {
+                tpa_free_off = yes
+                clr_country_flag = tpa_open
+                clr_country_flag = tpa_choosing
+                clr_country_flag = tpa_pending
+            }
+            tpa_change_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_country_flag = tpa_choosing
+            }
+            tpa_cancel_click = {
+                clr_country_flag = tpa_choosing
+            }
+            tpa_slot_decrease_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = { limit = { check_variable = { tpa_slot = 1 } } set_variable = { tpa_slot = 11 } }
+                else_if = { limit = { check_variable = { tpa_slot = 2 } } set_variable = { tpa_slot = 1 } }
+                else_if = { limit = { check_variable = { tpa_slot = 3 } } set_variable = { tpa_slot = 2 } }
+                else_if = { limit = { check_variable = { tpa_slot = 4 } } set_variable = { tpa_slot = 3 } }
+                else_if = { limit = { check_variable = { tpa_slot = 5 } } set_variable = { tpa_slot = 4 } }
+                else_if = { limit = { check_variable = { tpa_slot = 6 } } set_variable = { tpa_slot = 5 } }
+                else_if = { limit = { check_variable = { tpa_slot = 7 } } set_variable = { tpa_slot = 6 } }
+                else_if = { limit = { check_variable = { tpa_slot = 8 } } set_variable = { tpa_slot = 7 } }
+                else_if = { limit = { check_variable = { tpa_slot = 9 } } set_variable = { tpa_slot = 8 } }
+                else_if = { limit = { check_variable = { tpa_slot = 10 } } set_variable = { tpa_slot = 9 } }
+                else_if = { limit = { check_variable = { tpa_slot = 11 } } set_variable = { tpa_slot = 10 } }
+            }
+            tpa_slot_increase_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = { limit = { check_variable = { tpa_slot = 1 } } set_variable = { tpa_slot = 2 } }
+                else_if = { limit = { check_variable = { tpa_slot = 2 } } set_variable = { tpa_slot = 3 } }
+                else_if = { limit = { check_variable = { tpa_slot = 3 } } set_variable = { tpa_slot = 4 } }
+                else_if = { limit = { check_variable = { tpa_slot = 4 } } set_variable = { tpa_slot = 5 } }
+                else_if = { limit = { check_variable = { tpa_slot = 5 } } set_variable = { tpa_slot = 6 } }
+                else_if = { limit = { check_variable = { tpa_slot = 6 } } set_variable = { tpa_slot = 7 } }
+                else_if = { limit = { check_variable = { tpa_slot = 7 } } set_variable = { tpa_slot = 8 } }
+                else_if = { limit = { check_variable = { tpa_slot = 8 } } set_variable = { tpa_slot = 9 } }
+                else_if = { limit = { check_variable = { tpa_slot = 9 } } set_variable = { tpa_slot = 10 } }
+                else_if = { limit = { check_variable = { tpa_slot = 10 } } set_variable = { tpa_slot = 11 } }
+                else_if = { limit = { check_variable = { tpa_slot = 11 } } set_variable = { tpa_slot = 1 } }
+            }
+            tpa_preset_decrease_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = { limit = { check_variable = { tpa_preset = 0 } } set_variable = { tpa_preset = 6 } }
+                else_if = { limit = { check_variable = { tpa_preset = 1 } } set_variable = { tpa_preset = 0 } }
+                else_if = { limit = { check_variable = { tpa_preset = 2 } } set_variable = { tpa_preset = 1 } }
+                else_if = { limit = { check_variable = { tpa_preset = 3 } } set_variable = { tpa_preset = 2 } }
+                else_if = { limit = { check_variable = { tpa_preset = 4 } } set_variable = { tpa_preset = 3 } }
+                else_if = { limit = { check_variable = { tpa_preset = 5 } } set_variable = { tpa_preset = 4 } }
+                else_if = { limit = { check_variable = { tpa_preset = 6 } } set_variable = { tpa_preset = 5 } }
+            }
+            tpa_preset_increase_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = { limit = { check_variable = { tpa_preset = 0 } } set_variable = { tpa_preset = 1 } }
+                else_if = { limit = { check_variable = { tpa_preset = 1 } } set_variable = { tpa_preset = 2 } }
+                else_if = { limit = { check_variable = { tpa_preset = 2 } } set_variable = { tpa_preset = 3 } }
+                else_if = { limit = { check_variable = { tpa_preset = 3 } } set_variable = { tpa_preset = 4 } }
+                else_if = { limit = { check_variable = { tpa_preset = 4 } } set_variable = { tpa_preset = 5 } }
+                else_if = { limit = { check_variable = { tpa_preset = 5 } } set_variable = { tpa_preset = 6 } }
+                else_if = { limit = { check_variable = { tpa_preset = 6 } } set_variable = { tpa_preset = 0 } }
+            }
+            tpa_battalions_decrease_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = { limit = { check_variable = { tpa_battalions = 1 } } set_variable = { tpa_battalions = 20 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 2 } } set_variable = { tpa_battalions = 1 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 4 } } set_variable = { tpa_battalions = 2 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 5 } } set_variable = { tpa_battalions = 4 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 8 } } set_variable = { tpa_battalions = 5 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 10 } } set_variable = { tpa_battalions = 8 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 16 } } set_variable = { tpa_battalions = 10 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 20 } } set_variable = { tpa_battalions = 16 } }
+            }
+            tpa_battalions_increase_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                if = { limit = { check_variable = { tpa_battalions = 1 } } set_variable = { tpa_battalions = 2 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 2 } } set_variable = { tpa_battalions = 4 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 4 } } set_variable = { tpa_battalions = 5 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 5 } } set_variable = { tpa_battalions = 8 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 8 } } set_variable = { tpa_battalions = 10 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 10 } } set_variable = { tpa_battalions = 16 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 16 } } set_variable = { tpa_battalions = 20 } }
+                else_if = { limit = { check_variable = { tpa_battalions = 20 } } set_variable = { tpa_battalions = 1 } }
+            }
+            tpa_free_on_click = {
+                tpa_free_on = yes
+            }
+            tpa_free_off_click = {
+                tpa_free_off = yes
+            }
+            tpa_level_0_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_experience = 0 }
+            }
+            tpa_level_1_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_experience = 0.2 }
+            }
+            tpa_level_2_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_experience = 0.5 }
+            }
+            tpa_level_3_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_experience = 0.8 }
+            }
+            tpa_level_4_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_experience = 1 }
+            }
+            tpa_tick_0_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_1_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.1 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_2_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.2 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_3_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.3 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_4_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.4 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_5_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.5 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_6_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.6 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_7_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.7 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_8_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.8 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_9_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 0.9 }
+                tpa_update_marker = yes
+            }
+            tpa_tick_10_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                set_variable = { tpa_equipment = 1 }
+                tpa_update_marker = yes
+            }
+            tpa_kit_decrease_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_equipment = -0.01 }
+                clamp_variable = { var = tpa_equipment min = 0 max = 1 }
+                tpa_update_marker = yes
+            }
+            tpa_kit_decrease_shift_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_equipment = -0.1 }
+                clamp_variable = { var = tpa_equipment min = 0 max = 1 }
+                tpa_update_marker = yes
+            }
+            tpa_qty_decrease_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = -1 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_qty_decrease_shift_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = -5 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_qty_decrease_control_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = -10 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_qty_decrease_control_shift_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = -50 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_kit_increase_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_equipment = 0.01 }
+                clamp_variable = { var = tpa_equipment min = 0 max = 1 }
+                tpa_update_marker = yes
+            }
+            tpa_kit_increase_shift_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_equipment = 0.1 }
+                clamp_variable = { var = tpa_equipment min = 0 max = 1 }
+                tpa_update_marker = yes
+            }
+            tpa_qty_increase_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = 1 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_qty_increase_shift_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = 5 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_qty_increase_control_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = 10 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_qty_increase_control_shift_click = {
+                clr_country_flag = tpa_pending
+                clr_country_flag = tpa_result
+                add_to_variable = { tpa_count = 50 }
+                clamp_variable = { var = tpa_count min = 1 max = 500 }
+            }
+            tpa_build_click = {
+                tpa_build = yes
+            }
+            tpa_review_click = {
+                set_country_flag = tpa_pending
+            }
+            tpa_confirm_click = {
+                var:tpa_recipient = { set_variable = { ROOT.tpa_before = num_divisions } }
+                tpa_spawn = yes
+                var:tpa_recipient = { set_variable = { ROOT.tpa_added = num_divisions } }
+                subtract_from_variable = { tpa_added = tpa_before }
+                clr_country_flag = tpa_pending
+                set_country_flag = tpa_result
+            }
+        }
+        triggers = {
+            tpa_place_visible = { has_variable = tpa_target }
+            tpa_owner_visible = { has_variable = tpa_target }
+            tpa_where_visible = { NOT = { has_variable = tpa_target } }
+            tpa_where_hint_visible = { NOT = { has_variable = tpa_target } }
+            tpa_control_visible = { tpa_safe = yes NOT = { has_country_flag = tpa_choosing } }
+            tpa_disputed_visible = { has_variable = tpa_target tpa_safe = no NOT = { has_country_flag = tpa_choosing } }
+            tpa_select_hint_visible = { has_country_flag = tpa_choosing }
+            tpa_change_visible = { NOT = { has_country_flag = tpa_choosing } }
+            tpa_cancel_visible = { has_country_flag = tpa_choosing }
+            tpa_cancel_click_enabled = { has_variable = tpa_target }
+            tpa_preset_value_visible = { tpa_exists = no }
+            tpa_preset_decrease_visible = { tpa_exists = no }
+            tpa_preset_increase_visible = { tpa_exists = no }
+            tpa_battalions_value_visible = { tpa_exists = no }
+            tpa_battalions_decrease_visible = { tpa_exists = no }
+            tpa_battalions_increase_visible = { tpa_exists = no }
+            tpa_saved_visible = { tpa_exists = yes }
+            tpa_edit_hint_visible = { tpa_exists = yes var:tpa_recipient = { tag = ROOT } }
+            tpa_foreign_hint_visible = { tpa_exists = yes var:tpa_recipient = { NOT = { tag = ROOT } } }
+            tpa_free_on_visible = { NOT = { has_dynamic_modifier = tpa_free_edit } }
+            tpa_free_off_visible = { has_dynamic_modifier = tpa_free_edit }
+            tpa_level_0_on_visible = { check_variable = { tpa_experience = 0 } }
+            tpa_level_0_off_visible = { NOT = { check_variable = { tpa_experience = 0 } } }
+            tpa_level_1_on_visible = { check_variable = { tpa_experience = 0.2 } }
+            tpa_level_1_off_visible = { NOT = { check_variable = { tpa_experience = 0.2 } } }
+            tpa_level_2_on_visible = { check_variable = { tpa_experience = 0.5 } }
+            tpa_level_2_off_visible = { NOT = { check_variable = { tpa_experience = 0.5 } } }
+            tpa_level_3_on_visible = { check_variable = { tpa_experience = 0.8 } }
+            tpa_level_3_off_visible = { NOT = { check_variable = { tpa_experience = 0.8 } } }
+            tpa_level_4_on_visible = { check_variable = { tpa_experience = 1 } }
+            tpa_level_4_off_visible = { NOT = { check_variable = { tpa_experience = 1 } } }
+            tpa_kit_visible = { check_variable = { tpa_equipment > 0 } }
+            tpa_kit_min_visible = { check_variable = { tpa_equipment = 0 } }
+            tpa_build_visible = { tpa_exists = no }
+            tpa_build_click_enabled = { tpa_safe = yes NOT = { has_country_flag = tpa_choosing } }
+            tpa_review_visible = { tpa_exists = yes NOT = { has_country_flag = tpa_pending } }
+            tpa_review_click_enabled = { tpa_safe = yes NOT = { has_country_flag = tpa_choosing } }
+            tpa_confirm_visible = { tpa_exists = yes has_country_flag = tpa_pending }
+            tpa_confirm_click_enabled = { tpa_safe = yes NOT = { has_country_flag = tpa_choosing } }
+        }
+        properties = {
+            tpa_knob = { x = tpa_marker }
+        }
+    }
+}

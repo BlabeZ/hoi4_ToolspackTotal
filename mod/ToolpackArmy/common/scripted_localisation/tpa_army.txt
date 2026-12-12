@@ -1,0 +1,45 @@
+defined_text = {
+    name = "TpaSlot"
+    text = { trigger = { check_variable = { tpa_slot = 1 } } localization_key = tpa_Slot_0 }
+    text = { trigger = { check_variable = { tpa_slot = 2 } } localization_key = tpa_Slot_1 }
+    text = { trigger = { check_variable = { tpa_slot = 3 } } localization_key = tpa_Slot_2 }
+    text = { trigger = { check_variable = { tpa_slot = 4 } } localization_key = tpa_Slot_3 }
+    text = { trigger = { check_variable = { tpa_slot = 5 } } localization_key = tpa_Slot_4 }
+    text = { trigger = { check_variable = { tpa_slot = 6 } } localization_key = tpa_Slot_5 }
+    text = { trigger = { check_variable = { tpa_slot = 7 } } localization_key = tpa_Slot_6 }
+    text = { trigger = { check_variable = { tpa_slot = 8 } } localization_key = tpa_Slot_7 }
+    text = { trigger = { check_variable = { tpa_slot = 9 } } localization_key = tpa_Slot_8 }
+    text = { trigger = { check_variable = { tpa_slot = 10 } } localization_key = tpa_Slot_9 }
+    text = { trigger = { check_variable = { tpa_slot = 11 } } localization_key = tpa_Slot_10 }
+}
+
+defined_text = {
+    name = "TpaPreset"
+    text = { trigger = { check_variable = { tpa_preset = 0 } } localization_key = tpa_Preset_0 }
+    text = { trigger = { check_variable = { tpa_preset = 1 } } localization_key = tpa_Preset_1 }
+    text = { trigger = { check_variable = { tpa_preset = 2 } } localization_key = tpa_Preset_2 }
+    text = { trigger = { check_variable = { tpa_preset = 3 } } localization_key = tpa_Preset_3 }
+    text = { trigger = { check_variable = { tpa_preset = 4 } } localization_key = tpa_Preset_4 }
+    text = { trigger = { check_variable = { tpa_preset = 5 } } localization_key = tpa_Preset_5 }
+    text = { trigger = { check_variable = { tpa_preset = 6 } } localization_key = tpa_Preset_6 }
+}
+
+defined_text = {
+    name = "TpaStatus"
+    text = { trigger = { has_country_flag = tpa_choosing } localization_key = tpa_Status_0 }
+    text = { trigger = { tpa_safe = no } localization_key = tpa_Status_1 }
+    text = { trigger = { tpa_exists = no } localization_key = tpa_Status_2 }
+    text = { trigger = { has_country_flag = tpa_pending } localization_key = tpa_Status_3 }
+    text = { trigger = { has_country_flag = tpa_result check_variable = { tpa_added > 0 } } localization_key = tpa_Status_4 }
+    text = { trigger = { has_country_flag = tpa_result } localization_key = tpa_Status_5 }
+    text = { trigger = { always = yes } localization_key = tpa_Status_6 }
+}
+
+defined_text = {
+    name = "TpaRank"
+    text = { trigger = { check_variable = { tpa_experience = 0 } } localization_key = tpa_Rank_0 }
+    text = { trigger = { check_variable = { tpa_experience = 0.2 } } localization_key = tpa_Rank_1 }
+    text = { trigger = { check_variable = { tpa_experience = 0.5 } } localization_key = tpa_Rank_2 }
+    text = { trigger = { check_variable = { tpa_experience = 0.8 } } localization_key = tpa_Rank_3 }
+    text = { trigger = { check_variable = { tpa_experience = 1 } } localization_key = tpa_Rank_4 }
+}

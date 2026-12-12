@@ -1,0 +1,63 @@
+tpa_safe = {
+	has_variable = tpa_target
+	has_variable = tpa_recipient
+	var:tpa_recipient = {
+		exists = yes
+		var:ROOT.tpa_target = {
+			is_owned_by = PREV
+			is_fully_controlled_by = PREV
+		}
+	}
+}
+
+tpa_exists = {
+	has_variable = tpa_recipient
+	var:tpa_recipient = {
+		OR = {
+			AND = {
+				check_variable = { ROOT.tpa_slot = 1 }
+				has_template = "TP-01"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 2 }
+				has_template = "TP-02"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 3 }
+				has_template = "TP-03"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 4 }
+				has_template = "TP-04"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 5 }
+				has_template = "TP-05"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 6 }
+				has_template = "TP-06"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 7 }
+				has_template = "TP-07"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 8 }
+				has_template = "TP-08"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 9 }
+				has_template = "Crack Unit"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 10 }
+				has_template = "Crack Unit Type 2"
+			}
+			AND = {
+				check_variable = { ROOT.tpa_slot = 11 }
+				has_template = "Crack Unit Type 3"
+			}
+		}
+	}
+}
