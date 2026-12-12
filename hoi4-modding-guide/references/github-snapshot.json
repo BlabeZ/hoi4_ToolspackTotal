@@ -1,0 +1,91 @@
+{
+  "repository": "https://github.com/cwtools/cwtools-hoi4-config",
+  "commit": "297dd69c42aabe10078a8b7ab7f2d07ee631d4ef",
+  "retrieved_date": "2026-10-24",
+  "license": "MIT",
+  "included": [
+    "Config/",
+    "README.md",
+    "LICENSE"
+  ],
+  "file_count": 116,
+  "local_edition": "Development reference only. Filtered rules differ from the upstream commit. Omitted specific mod extensions and two unverified custom mission names. Line positions preserved in Config.",
+  "filtered_config_files": {
+    "effects.cwt": {
+      "original_sha256": "a2566ced5b41cb8da93e0e4c315b9308e701fb9f2dcbc0253d9b5b239ff433b8",
+      "omitted_line_ranges": [
+        [
+          1788,
+          1788
+        ],
+        [
+          1838,
+          1838
+        ],
+        [
+          1902,
+          1902
+        ]
+      ],
+      "local_sha256": "85bee1f12472ce697e40ae88e7cfd1e9b398a23ac0ab8f1781958ccbeba1e5bc"
+    },
+    "shared_enums.cwt": {
+      "original_sha256": "c567759ecedf4aee9222fb1ef542434af108af10d476d67fd855a3c522beadb8",
+      "omitted_line_ranges": [
+        [
+          108,
+          263
+        ]
+      ],
+      "local_sha256": "e06531bb72ad3239d8cfeab883c0e0e35ed8e16da926d121db3694f799d58e54"
+    },
+    "variables.cwt": {
+      "original_sha256": "b43a39317723dabe01bd9584adeac8aa27e05504b7d587f886165cf9ece3cb21",
+      "omitted_line_ranges": [
+        [
+          159,
+          160
+        ],
+        [
+          1047,
+          1050
+        ]
+      ],
+      "local_sha256": "d64348fcc1b5454f97a9e4cfff326031b59c0d17c7238775668c0e86a9b0fa72"
+    },
+    "common/consolidated_ai.cwt": {
+      "original_sha256": "d80a731b2ab09911540761b75804b847cdabab7a9f892f30fcad5706ae7ae62d",
+      "omitted_line_ranges": [
+        [
+          324,
+          324
+        ]
+      ],
+      "local_sha256": "09858b9a0eda30ee4cade960a0567b6c421d8cb51cdc3ef8c28183f5bb4f3d89"
+    },
+    "common/special_projects.cwt": {
+      "original_sha256": "8f67e44093454310b11501ec0ef6f1e0ce9e9c2ba28f2ca9be1517dddccb8ca7",
+      "omitted_line_ranges": [
+        [
+          52,
+          62
+        ]
+      ],
+      "local_sha256": "78179f95e534b0e098660c840609df7ddaa0ee7d1e09c7078effec5b79429465"
+    },
+    "common/units.cwt": {
+      "original_sha256": "2ced64bfc3f1e155e1d0669ad06ace302d03d01e3926d133049e72597da623ed",
+      "omitted_line_ranges": [
+        [
+          460,
+          468
+        ],
+        [
+          487,
+          488
+        ]
+      ],
+      "local_sha256": "32d2c82d1ec1db9e39ba428a75b60addbf1efb3f39ad2a16ae9b122f5fa387e8"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Local OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+
+# Local environment, caches, and game test output
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.dmp
+*.hoi4

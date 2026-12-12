@@ -1,0 +1,34 @@
+[
+  {
+    "id": "Modding",
+    "url": "https://hoi4.paradoxwikis.com/Modding",
+    "retrieved_at_utc": "2026-10-24T13:43:53.304405+00:00",
+    "title": "Modding - Hearts of Iron 4 Wiki",
+    "revision_id": 105601,
+    "revision_url": "https://hoi4.paradoxwikis.com/index.php?title=Modding&oldid=105601",
+    "history_url": "https://hoi4.paradoxwikis.com/index.php?title=Modding&action=history",
+    "last_modified_text": "This page was last edited on 17 October 2026, at 11:05.",
+    "license": "CC BY-SA 3.0; exceptions may apply as noted in source",
+    "local_path": "references/wiki/Modding.txt",
+    "sha256": "b8fa06aebb690a9151ba607803425727924c7803466755dfbb05ec116903ce55",
+    "characters": 79232,
+    "normalized_text_sha256": "64e1d0367eb33c9f87f131d6d0fc7d2b7d3c371c7dc0aea71c1b2300d84be448",
+    "source_snapshot_sha256": "39c24c11f6e7748bd817bbce2aaabff1cccb955e85b4187a60261c88a0852930",
+    "transformation": "Local edit: numeric Workshop item IDs in descriptor examples replaced by <ITEM_ID>."
+  },
+  {
+    "id": "Console_commands",
+    "url": "https://hoi4.paradoxwikis.com/Console_commands",
+    "retrieved_at_utc": "2026-10-24T13:43:56.257095+00:00",
+    "title": "Console commands - Hearts of Iron 4 Wiki",
+    "revision_id": 105588,
+    "revision_url": "https://hoi4.paradoxwikis.com/index.php?title=Console_commands&oldid=105588",
+    "history_url": "https://hoi4.paradoxwikis.com/index.php?title=Console_commands&action=history",
+    "last_modified_text": "This page was last edited on 17 October 2026, at 11:02.",
+    "license": "CC BY-SA 3.0; exceptions may apply as noted in source",
+    "local_path": "references/wiki/Console_commands.txt",
+    "sha256": "c8ea88df47f9dea308e6de33633dd1bc09fa79a6eca0118ac8e712fcd5df485e",
+    "characters": 31753,
+    "normalized_text_sha256": "9267700019834fc0c0a147f85a0d3b9db7cb7b588495fec8dddb2c61045f5c8a"
+  }
+]

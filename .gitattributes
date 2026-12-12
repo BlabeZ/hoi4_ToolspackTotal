@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+*.json text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Preserve the on-disk bytes used by the reference checksums.
+hoi4-modding-guide/references/** -text !eol
